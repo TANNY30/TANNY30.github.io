@@ -110,7 +110,17 @@ footer { border-top: 1px solid var(--line); padding-top: 25px; padding-bottom: 3
 @media(max-width: 360px) { header,main,footer { padding-left: 15px; padding-right: 15px; } .impact-grid .metric { padding: 12px; } }
 @media(prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
 @media print { :root { --bg: #fff; --paper: #fff; } header nav,.actions,.skip-link { display: none; } .hero { padding: 25px 0; grid-template-columns: 1fr; } .hero-aside { display: none; } section { padding: 22px 0; } .panel,.metric { break-inside: avoid; } }
-</style><meta content="Tanmay Upadhyay | Staff AI &amp; Platform Engineering" property="og:title"/><meta content="Production AI systems, distributed cloud platforms, technical leadership and public engineering case studies." property="og:description"/></head><body><a class="skip-link" href="#main-content">Skip to main content</a><header><div class="brand"><span aria-hidden="true" class="brand-mark">TU</span>Engineering portfolio</div><nav aria-label="Main navigation"><a href="#impact">Impact</a><a href="#experience">Experience</a><a href="#work">Public projects</a><a href="#expertise">Expertise</a><a href="#connect">Connect</a><a href="https://github.com/TANNY30">GitHub</a></nav></header><main id="main-content">
+
+.repo-toolbar { display:flex; align-items:center; justify-content:space-between; gap:14px; margin:18px 0; flex-wrap:wrap; }
+.repo-status { margin:0; flex:1 1 230px; }
+.repo-grid { align-items:stretch; }
+.repo-card { display:flex; flex-direction:column; min-width:0; }
+.repo-card h3 { overflow-wrap:anywhere; }
+.repo-card p { overflow-wrap:anywhere; }
+.repo-card .repo-links { margin-top:auto; padding-top:10px; display:flex; flex-wrap:wrap; gap:8px 16px; font-size:.88rem; }
+.repo-meta { display:flex; flex-wrap:wrap; gap:6px; margin:0 0 14px; }
+@media(max-width:700px) { .repo-toolbar .button { width:100%; } }
+</style><meta content="Tanmay Upadhyay | Staff AI &amp; Platform Engineering" property="og:title"/><meta content="Production AI systems, distributed cloud platforms, technical leadership and public engineering case studies." property="og:description"/></head><body><a class="skip-link" href="#main-content">Skip to main content</a><header><div class="brand"><span aria-hidden="true" class="brand-mark">TU</span>Engineering portfolio</div><nav aria-label="Main navigation"><a href="#impact">Impact</a><a href="#experience">Experience</a><a href="#work">Public projects</a><a href="#expertise">Expertise</a><a href="#more">All repositories</a><a href="#connect">Connect</a><a href="https://github.com/TANNY30">GitHub</a></nav></header><main id="main-content">
 <div class="hero"><div class="hero-copy"><div class="eyebrow">Staff AI &amp; Platform Engineering / Forward Deployed Engineering</div><h1>Tanmay Upadhyay.</h1><p class="lead"><strong>From ambiguous business problems to reliable production systems.</strong></p><p class="lead">AI systems and cloud solutions engineer with 9.5 years of experience delivering production AI agents, retrieval-augmented generation (RAG) platforms and distributed cloud systems. I connect client needs with architecture, hands-on implementation, deployment and operational reliability.</p><p class="cert-line">Google Cloud Professional Machine Learning Engineer · Professional Data Engineer</p><div class="actions"><a class="button primary" href="#experience">Explore professional impact</a><a class="button" href="#work">Public engineering projects</a><a class="button" href="https://www.linkedin.com/in/tanmay-upadhyay-660ab181/">LinkedIn ↗</a></div></div><aside aria-label="Engineering focus" class="hero-aside"><div class="aside-label">Engineering focus</div><div class="aside-title">Systems thinking.<br/>Production discipline.</div><div class="focus-item"><strong>AI &amp; agent systems</strong><span>Production RAG, enterprise agents, retrieval and serving performance.</span></div><div class="focus-item"><strong>Distributed platforms</strong><span>Streaming, durable execution, cloud architecture and reliability.</span></div><div class="focus-item"><strong>Technical leadership</strong><span>Architecture ownership, cross-functional delivery and engineering teams.</span></div></aside></div>
 <section id="impact"><div class="kicker"><span class="section-number">01</span><span>Professional impact</span></div><h2>Engineering outcomes at production scale.</h2><div class="metrics impact-grid"><div class="metric"><strong>22,000+</strong><span>messages/sec · streaming platform</span></div><div class="metric"><strong>&lt;4 s</strong><span>steady-state p99 · AI serving</span></div><div class="metric"><strong>100</strong><span>quantitative analysts supported</span></div><div class="metric"><strong>24 hours</strong><span>document processing, down from weeks</span></div><div class="metric"><strong>~95%</strong><span>fewer critical production incidents</span></div><div class="metric"><strong>14</strong><span>engineers led in one team</span></div></div><p class="note">Selected professional outcomes reported in my résumé; metrics refer to different engagements and are not public project benchmarks.</p></section>
 <section id="experience"><div class="kicker"><span class="section-number">02</span><span>Professional experience</span></div><h2>Architecture, delivery and technical leadership.</h2>
@@ -129,5 +139,80 @@ footer { border-top: 1px solid var(--line); padding-top: 25px; padding-bottom: 3
 <div class="metrics"><div class="metric"><strong>87,182</strong><span>tokens, documented sample</span></div><div class="metric"><strong>₹145.19</strong><span>model cost, sample run</span></div><div class="metric"><strong>₹0</strong><span>model cost, cached re-stitch</span></div></div><p class="note">Repository-reported eight-scene example, around 21 minutes of audio. Cached result assumes all assets already exist; excludes local compute and other operating costs.</p>
 <div class="details"><div><h3>Problem &amp; design</h3><p>Automate a multi-stage creative workflow without requiring every asset to be regenerated when rendering changes or external APIs fail.</p></div><div><h3>Resilience</h3><p>Persist completed assets, resume from checkpoints, pace model requests, and back off on quota errors. Independent audio and image tracks overlap execution.</p></div><div><h3>Cost &amp; quality</h3><p>Bound multimodal reference history while preserving an initial visual anchor. Record token usage and per-stage spending; reuse completed assets for local rendering.</p></div><div><h3>Next engineering questions</h3><p>Evaluate visual consistency against a labeled dataset, test interrupted and concurrent jobs, and introduce distributed job ownership and tenant-level budgets as demand grows.</p></div></div><div class="actions"><a class="button primary" href="https://github.com/TANNY30/ai_story_creator">Source &amp; telemetry ↗</a></div></article></section>
 <section id="expertise"><div class="kicker"><span class="section-number">04</span><span>Technical expertise</span></div><h2>Systems, AI and cloud delivery.</h2><div class="grid"><article class="panel"><h3>AI &amp; agentic systems</h3><p>Vertex AI Agent Engine, Google ADK, A2A, RAG, embeddings, chunking, retrieval optimization and prompt engineering.</p></article><article class="panel"><h3>Distributed cloud platforms</h3><p>Pub/Sub, Dataflow, Apache Beam, BigQuery, Airflow, Cloud Run, Cloud Functions and event-driven architecture.</p></article><article class="panel"><h3>Production delivery</h3><p>Terraform, Docker, CI/CD, API Gateway, Secret Manager, Identity Platform, REST integrations, Python, SQL and shell scripting.</p></article><article class="panel"><h3>Reliability &amp; engineering effectiveness</h3><p>Tail latency, cold-start tuning, centralized logging, alerting, data quality, disaster recovery, and AI-assisted development using Claude Code, Gemini Code Assist and OpenAI Codex.</p></article></div><h3 style="margin-top:30px">Education &amp; certifications</h3><div class="grid"><article class="panel"><h3>Google Cloud</h3><p>Professional Machine Learning Engineer<br/>Professional Data Engineer</p></article><article class="panel"><h3>Education</h3><p>M.Eng., Mechanical Engineering — University of Texas at Arlington, 2020<br/>B.Tech., Aerospace Engineering — UPES, Dehradun, 2014</p></article></div></section><section id="principles"><div class="kicker"><span class="section-number">05</span><span>Engineering philosophy</span></div><h2>Correctness, simplicity, evidence.</h2><div class="grid"><article class="panel"><h3>Design for failure</h3><p>Make recovery semantics, retry behavior and idempotency explicit rather than relying on a happy-path execution model.</p></article><article class="panel"><h3>Prefer operational simplicity</h3><p>Choose the fewest infrastructure components that meet the correctness and performance requirements, then evolve using measured bottlenecks.</p></article><article class="panel"><h3>Measure what matters</h3><p>Use throughput, tail latency, recovery, token consumption and cost to assess trade-offs; distinguish local measurements from service commitments.</p></article><article class="panel"><h3>Make systems understandable</h3><p>Document architecture, invariants, limits and reproducible verification paths so other engineers can evaluate and extend a design.</p></article></div></section>
-<section id="more"><div class="kicker"><span class="section-number">06</span><span>Additional projects</span></div><h2>Supporting engineering work.</h2><div class="grid"><article class="panel"><h3>Transaction Capture Web App</h3><p>Full-stack financial transaction capture using a React interface, FastAPI backend and SQLAlchemy persistence.</p><a href="https://github.com/TANNY30/Transaction-Web-App-FastAPI-React.js">View repository ↗</a></article><article class="panel"><h3>RSS Feed Processor</h3><p>Java-based RSS ingestion and parsing project with a Gradle build.</p><a href="https://github.com/TANNY30/RSSFeed">View repository ↗</a></article></div></section>
-<section id="connect"><div class="kicker"><span class="section-number">07</span><span>Connect</span></div><h2>Discuss architecture. Explore the code.</h2><p>Connect with me for conversations about production AI, distributed systems, platform engineering and client-facing technical delivery.</p><div class="actions"><a class="button primary" href="https://www.linkedin.com/in/tanmay-upadhyay-660ab181/">LinkedIn ↗</a><a class="button" href="https://github.com/TANNY30">GitHub / TANNY30 ↗</a></div></section></main><footer>Tanmay Upadhyay · Engineering portfolio. Professional outcomes are résumé-reported; public project benchmarks are repository-reported and not production SLAs.</footer></body></html>
+<section id="more"><div class="kicker"><span class="section-number">06</span><span>Public repository directory</span></div><h2>Explore my complete public engineering work.</h2><p>All public repositories owned by TANNY30, including the featured case studies, supporting projects and portfolio repositories. The directory refreshes from GitHub when this page opens.</p>
+<div class="repo-toolbar"><p class="note repo-status" id="repo-status" role="status" aria-live="polite">Showing four previously documented projects. Loading the current GitHub directory…</p><a class="button" href="https://github.com/TANNY30?tab=repositories">Browse all on GitHub ↗</a></div>
+<div class="grid repo-grid" id="repo-grid">
+<article class="panel repo-card"><div class="kicker">Featured case study</div><h3>Chronos / Workflow-engine</h3><p>Durable workflow execution, distributed coordination and recovery.</p><div class="repo-links"><a href="https://github.com/TANNY30/Workflow-engine">View repository ↗</a><a href="#work">Read case studies</a></div></article>
+<article class="panel repo-card"><div class="kicker">Featured case study</div><h3>StoryNarrator / ai_story_creator</h3><p>Resumable AI content generation and multimedia pipeline.</p><div class="repo-links"><a href="https://github.com/TANNY30/ai_story_creator">View repository ↗</a><a href="#work">Read case studies</a></div></article>
+<article class="panel repo-card"><h3>Transaction-Web-App-FastAPI-React.js</h3><p>Full-stack financial transaction capture using a React interface, FastAPI backend and SQLAlchemy persistence.</p><div class="repo-links"><a href="https://github.com/TANNY30/Transaction-Web-App-FastAPI-React.js">View repository ↗</a></div></article>
+<article class="panel repo-card"><h3>RSSFeed</h3><p>Java-based RSS ingestion and parsing project with a Gradle build.</p><div class="repo-links"><a href="https://github.com/TANNY30/RSSFeed">View repository ↗</a></div></article>
+</div><noscript><p class="note">JavaScript is disabled. The four cards above are a saved selection; open the full GitHub repository directory for the current list.</p></noscript>
+</section>
+<section id="connect"><div class="kicker"><span class="section-number">07</span><span>Connect</span></div><h2>Discuss architecture. Explore the code.</h2><p>Connect with me for conversations about production AI, distributed systems, platform engineering and client-facing technical delivery.</p><div class="actions"><a class="button primary" href="https://www.linkedin.com/in/tanmay-upadhyay-660ab181/">LinkedIn ↗</a><a class="button" href="https://github.com/TANNY30">GitHub / TANNY30 ↗</a></div></section></main><footer>Tanmay Upadhyay · Engineering portfolio. Professional outcomes are résumé-reported; public project benchmarks are repository-reported and not production SLAs.</footer><script>
+(() => {
+  'use strict';
+  const owner = 'TANNY30';
+  const grid = document.getElementById('repo-grid');
+  const status = document.getElementById('repo-status');
+  const featured = new Set(['workflow-engine', 'ai_story_creator']);
+  const element = (tag, cls, text) => {
+    const node = document.createElement(tag);
+    if (cls) node.className = cls;
+    if (text !== undefined) node.textContent = text;
+    return node;
+  };
+  function card(repo) {
+    const article = element('article', 'panel repo-card');
+    const isFeatured = featured.has(repo.name.toLowerCase());
+    if (isFeatured) article.append(element('div', 'kicker', 'Featured case study'));
+    article.append(element('h3', '', repo.name));
+    article.append(element('p', '', repo.description || 'Repository source and documentation on GitHub.'));
+    const metadata = element('div', 'repo-meta');
+    if (repo.language) metadata.append(element('span', 'tag', repo.language));
+    if (repo.fork) metadata.append(element('span', 'tag', 'Fork'));
+    if (repo.archived) metadata.append(element('span', 'tag', 'Archived'));
+    if (metadata.childElementCount) article.append(metadata);
+    const links = element('div', 'repo-links');
+    const link = element('a', '', 'View repository ↗');
+    link.href = 'https://github.com/' + owner + '/' + encodeURIComponent(repo.name);
+    links.append(link);
+    if (isFeatured) {
+      const detail = element('a', '', 'Read case studies');
+      detail.href = '#work'; links.append(detail);
+    }
+    article.append(links);
+    return article;
+  }
+  async function loadRepositories() {
+    const repos = new Map();
+    const controller = new AbortController();
+    const timeout = setTimeout(() => controller.abort(), 15000);
+    try {
+      let page = 1;
+      while (true) {
+        const url = `https://api.github.com/users/${owner}/repos?type=owner&sort=updated&direction=desc&per_page=100&page=${page}`;
+        const response = await fetch(url, {headers: {'Accept': 'application/vnd.github+json'}, signal: controller.signal});
+        if (!response.ok) throw new Error('GitHub returned ' + response.status);
+        const batch = await response.json();
+        if (!Array.isArray(batch)) throw new Error('Unexpected GitHub response');
+        for (const repo of batch) {
+          if (repo && typeof repo.name === 'string' && repo.owner && typeof repo.owner.login === 'string' && repo.owner.login.toLowerCase() === owner.toLowerCase() && repo.private === false) {
+            repos.set(repo.name.toLowerCase(), repo);
+          }
+        }
+        if (batch.length < 100) break;
+        page++;
+      }
+      const all = [...repos.values()];
+      all.sort((a,b) => Number(featured.has(b.name.toLowerCase())) - Number(featured.has(a.name.toLowerCase())) || a.name.localeCompare(b.name, undefined, {sensitivity:'base'}));
+      const fragment = document.createDocumentFragment();
+      for (const repo of all) fragment.append(card(repo));
+      grid.replaceChildren(fragment);
+      status.textContent = all.length === 0 ? 'GitHub reports no public repositories for this account.' : `Showing all ${all.length} public ${all.length === 1 ? 'repository' : 'repositories'} returned by GitHub · updated on page load.`;
+    } catch (error) {
+      status.textContent = 'Live GitHub directory unavailable. Showing four saved projects; use Browse all on GitHub for the current list.';
+    } finally { clearTimeout(timeout); }
+  }
+  loadRepositories();
+})();
+</script></body></html>
